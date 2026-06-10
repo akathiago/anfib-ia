@@ -1,0 +1,186 @@
+/* ==========================================================================
+   ANFIB.IA — nota.css
+   Página de artículo: encabezado fuerte, imagen-bloque de color, cuerpo de
+   lectura cómodo y pie de navegación. Coherente con la portada.
+   ========================================================================== */
+
+.nota { padding-block: clamp(2.5rem, 6vw, 4.5rem) var(--sp-4); }
+
+.nota__cuerpo { max-width: 760px; }
+
+/* --- Encabezado ----------------------------------------------------------- */
+.nota__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding-bottom: var(--sp-4);
+  margin-bottom: var(--sp-4);
+  border-bottom: 1.5px solid var(--tinta);
+}
+
+.nota__head .kicker {
+  align-self: flex-start;
+  background: var(--lima);
+  color: var(--sobre-lima);
+  padding: 0.4em 0.7em;
+}
+
+.nota__meta {
+  font-family: var(--fuente-texto);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--tinta-70);
+}
+
+.nota__titulo {
+  font-size: var(--fs-h1);
+  margin-top: var(--sp-1);
+}
+
+.nota__bajada {
+  font-size: var(--fs-lead);
+  font-weight: 400;
+  color: var(--tinta-70);
+}
+
+.nota__firma {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--tinta);
+}
+
+/* --- Imagen principal (bloque de color) ----------------------------------- */
+.nota__figura { margin-bottom: var(--sp-4); }
+
+.nota__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1.5px solid var(--tinta);
+}
+
+.nota__figura-ph {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--cobalto);
+  border: 1.5px solid var(--tinta);
+  overflow: hidden;
+  display: grid;
+  place-items: end start;
+  padding: var(--sp-3);
+}
+.nota__figura-ph::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(135deg,
+      transparent 0 22px,
+      rgba(255,255,255,0.08) 22px 44px);
+}
+.nota__figura-ph .meta {
+  position: relative;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--papel);
+  background: var(--tinta);
+  padding: 0.45em 0.8em;
+}
+
+.nota__epigrafe {
+  margin-top: var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--tinta-70);
+}
+
+/* --- Cuerpo de lectura ---------------------------------------------------- */
+.nota__texto {
+  font-size: 1.18rem;
+  line-height: 1.78;
+  color: var(--tinta);
+}
+
+.nota__texto > p { margin-bottom: var(--sp-3); }
+
+/* Capitular de color en el primer párrafo. */
+.nota__texto > p:first-of-type::first-letter {
+  font-family: var(--fuente-display);
+  font-weight: 800;
+  font-size: 4em;
+  line-height: 0.72;
+  float: left;
+  margin: 0.06em 0.1em 0 0;
+  color: var(--coral);
+}
+
+.destacado {
+  background: var(--lima);
+  color: var(--sobre-lima);
+  padding: 0.05em 0.28em;
+  font-weight: 600;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.nota__ladillo {
+  font-family: var(--fuente-display);
+  font-size: var(--fs-h2);
+  margin: var(--sp-4) 0 var(--sp-2);
+  color: var(--tinta);
+}
+
+.nota__cita {
+  font-family: var(--fuente-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3.5vw, 2.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--tinta);
+  border-left: 6px solid var(--coral);
+  padding-left: var(--sp-3);
+  margin: var(--sp-5) 0;
+}
+
+.nota__texto code {
+  font-family: ui-monospace, "Consolas", monospace;
+  font-size: 0.88em;
+  background: var(--papel-2);
+  border: 1.5px solid var(--linea);
+  border-radius: 3px;
+  padding: 0.1em 0.4em;
+}
+
+/* --- Pie de navegación ---------------------------------------------------- */
+.nota__volver {
+  margin-top: var(--sp-5);
+  padding-top: var(--sp-3);
+  border-top: 1.5px solid var(--tinta);
+}
+
+.nota__volver-link {
+  display: inline-block;
+  font-family: var(--fuente-texto);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--tinta);
+  background: var(--papel);
+  border: 1.5px solid var(--tinta);
+  padding: 0.7em 1.3em;
+  transition: transform var(--t-rapida), box-shadow var(--t-rapida);
+}
+.nota__volver-link:hover,
+.nota__volver-link:focus-visible {
+  transform: translate(-3px, -3px);
+  box-shadow: 5px 5px 0 var(--tinta);
+}
+
+/* --- RESPONSIVE ----------------------------------------------------------- */
+@media (max-width: 700px) {
+  .nota__texto { font-size: 1.08rem; }
+}

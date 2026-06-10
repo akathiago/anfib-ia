@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tipografías del título — ANFIB.IA</title>
+  <meta name="description" content="Prueba de tipografías para el título «El cansancio de mirar».">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+
+  <!-- Fuentes candidatas para esta prueba (además de Bricolage, ya cargada en tokens) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Playfair+Display:wght@700;800&family=Space+Grotesk:wght@500;700&family=Instrument+Serif&display=swap">
+
+  <style>
+    /* --- Página de prueba (autocontenida) --------------------------------- */
+    .prueba {
+      padding-block: clamp(2.5rem, 6vw, 5rem) var(--sp-6);
+    }
+
+    .prueba__intro {
+      padding-bottom: var(--sp-3);
+      margin-bottom: var(--sp-5);
+      border-bottom: 1.5px solid var(--tinta);
+    }
+    .prueba__intro h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      margin-bottom: var(--sp-2);
+    }
+    .prueba__intro p {
+      font-size: var(--fs-lead);
+      color: var(--tinta-70);
+    }
+
+    /* Cada variante */
+    .variante {
+      padding-block: var(--sp-4);
+      border-bottom: 1.5px solid var(--linea);
+    }
+    .variante:last-child { border-bottom: 0; }
+
+    .variante__cabecera {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: var(--sp-2);
+      margin-bottom: var(--sp-3);
+    }
+    .variante__numero {
+      font-family: var(--fuente-display);
+      font-weight: 800;
+      font-size: var(--fs-h2);
+      line-height: 1;
+      color: var(--cobalto);
+      letter-spacing: -0.04em;
+    }
+    .variante__nombre {
+      font-family: var(--fuente-texto);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: var(--tracking-eyebrow);
+      font-size: var(--fs-xs);
+      background: var(--tinta);
+      color: var(--papel);
+      padding: 0.45em 0.8em;
+    }
+    .variante__nota {
+      font-family: var(--fuente-texto);
+      font-size: var(--fs-sm);
+      color: var(--tinta-70);
+    }
+    .variante.is-original .variante__numero { color: var(--coral); }
+    .variante.is-original .variante__nombre { background: var(--coral); color: var(--tinta); }
+
+    /* El título de muestra */
+    .muestra {
+      font-size: var(--fs-h1);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    /* --- Las 5 tipografías ------------------------------------------------- */
+    /* 1 · Original */
+    .tf-bricolage { font-family: var(--fuente-display); font-weight: 800; letter-spacing: -0.03em; }
+    /* 2 · Fraunces */
+    .tf-fraunces  { font-family: "Fraunces", Georgia, serif; font-weight: 800; letter-spacing: -0.015em; line-height: 0.98; }
+    /* 3 · Playfair Display */
+    .tf-playfair  { font-family: "Playfair Display", Georgia, serif; font-weight: 800; letter-spacing: -0.005em; line-height: 1; }
+    /* 4 · Space Grotesk */
+    .tf-space     { font-family: "Space Grotesk", "Arial Narrow", sans-serif; font-weight: 700; letter-spacing: -0.03em; }
+    /* 5 · Instrument Serif */
+    .tf-instrument{ font-family: "Instrument Serif", Georgia, serif; font-weight: 400; letter-spacing: 0; line-height: 1; font-size: clamp(2.8rem, 7vw, 6rem); }
+  </style>
+</head>
+<body>
+
+  <!-- ======================= CABECERA ======================= -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__barra">
+      <a class="cabecera__logo" href="index.html">ANFIB<span class="cabecera__punto">.</span>IA</a>
+      <nav class="cabecera__nav" aria-label="Secciones">
+        <a href="notas/nota-destacada.html">← Volver a la nota</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prueba">
+    <div class="contenedor">
+
+      <div class="prueba__intro">
+        <span class="kicker">Prueba de tipografía</span>
+        <h1>El título de la nota, en 5 tipografías</h1>
+        <p>
+          La misma frase, «El cansancio de mirar», con cinco fuentes distintas.
+          La primera es la que está hoy en la nota. Elegí la que más te guste y
+          te la dejo aplicada.
+        </p>
+      </div>
+
+      <!-- 1 · ORIGINAL -->
+      <section class="variante is-original">
+        <div class="variante__cabecera">
+          <span class="variante__numero">01</span>
+          <span class="variante__nombre">Bricolage Grotesque · actual</span>
+          <span class="variante__nota">Grotesca display, con carácter. La que ya usa la revista.</span>
+        </div>
+        <h2 class="muestra tf-bricolage">El cansancio de mirar</h2>
+      </section>
+
+      <!-- 2 · FRAUNCES -->
+      <section class="variante">
+        <div class="variante__cabecera">
+          <span class="variante__numero">02</span>
+          <span class="variante__nombre">Fraunces</span>
+          <span class="variante__nota">Serif moderna de alto contraste. Más «revista literaria».</span>
+        </div>
+        <h2 class="muestra tf-fraunces">El cansancio de mirar</h2>
+      </section>
+
+      <!-- 3 · PLAYFAIR DISPLAY -->
+      <section class="variante">
+        <div class="variante__cabecera">
+          <span class="variante__numero">03</span>
+          <span class="variante__nombre">Playfair Display</span>
+          <span class="variante__nota">Serif clásica y elegante. Tono editorial tradicional.</span>
+        </div>
+        <h2 class="muestra tf-playfair">El cansancio de mirar</h2>
+      </section>
+
+      <!-- 4 · SPACE GROTESK -->
+      <section class="variante">
+        <div class="variante__cabecera">
+          <span class="variante__numero">04</span>
+          <span class="variante__nombre">Space Grotesk</span>
+          <span class="variante__nota">Grotesca geométrica, más fría y tecnológica.</span>
+        </div>
+        <h2 class="muestra tf-space">El cansancio de mirar</h2>
+      </section>
+
+      <!-- 5 · INSTRUMENT SERIF -->
+      <section class="variante">
+        <div class="variante__cabecera">
+          <span class="variante__numero">05</span>
+          <span class="variante__nombre">Instrument Serif</span>
+          <span class="variante__nota">Serif fina y aireada. Delicada, casi de papel antiguo.</span>
+        </div>
+        <h2 class="muestra tf-instrument">El cansancio de mirar</h2>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ======================= PIE ======================= -->
+  <footer class="pie">
+    <div class="contenedor pie__grid">
+      <div class="pie__marca">ANFIB<span class="cabecera__punto">.</span>IA</div>
+      <div class="pie__meta">
+        Prueba de tipografías · Edición 00<br>
+        Hecha en el barro · <span data-fecha>2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+/* ==========================================================================
+   ANFIB.IA — efectos.css
+   Revelado suave al hacer scroll para los bloques que están más abajo (las
+   tarjetas y el cuerpo de las notas). La entrada del primer pantallazo la
+   maneja portada.css. Si no querés nada de esto, borrá este archivo + efectos.js.
+   La clase .reveal-init la agrega el JS; sin JS, nada se oculta.
+   ========================================================================== */
+
+.reveal-init {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+.reveal-init.reveal-on {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+
+/* Escalonado de las tres tarjetas de portada. */
+.cortas__grid .corta:nth-child(1).reveal-on { transition-delay: 0.00s; }
+.cortas__grid .corta:nth-child(2).reveal-on { transition-delay: 0.10s; }
+.cortas__grid .corta:nth-child(3).reveal-on { transition-delay: 0.20s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-init,
+  .reveal-init.reveal-on {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

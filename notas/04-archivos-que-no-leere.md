@@ -1,0 +1,19 @@
+# Archivos que nunca voy a leer
+
+Tengo catorce mil fotos en el teléfono. Calculé que, si las mirara una por una a un ritmo razonable, me llevaría días enteros sin dormir. Nunca lo voy a hacer. Las guardo igual.
+
+Hay algo extraño en esta forma de poseer. Esas fotos son mías en el sentido jurídico y son ajenas en cualquier sentido que importe, porque no las veo, no las recuerdo, muchas ni siquiera sé que existen. Documenté tanto que dejé de mirar. Y sospecho que no me pasa solo con las fotos. Tengo libros que compré y no leí, artículos guardados para después, cursos a medio empezar, una carpeta llamada "leer" que es más bien un cementerio de buenas intenciones.
+
+Acumular se volvió gratis, y al volverse gratis cambió de naturaleza. Cuando guardar costaba —espacio, dinero, esfuerzo— guardábamos poco y elegido. El álbum familiar tenía treinta fotos porque cada foto costaba revelarla, y esa restricción producía algo valioso: cada imagen había sido elegida dos veces, al sacarla y al conservarla. La abundancia barrió con esa segunda elección. Ahora guardamos todo porque descartar cuesta más trabajo que acumular. La pereza cambió de lado.
+
+Me pregunto qué le hace esto a la memoria. Solíamos recordar porque no podíamos registrar; la memoria era el único archivo disponible, y por eso la cuidábamos, repetíamos las historias, las pulíamos en cada sobremesa hasta dejarlas memorables. Ahora delegamos el registro en los dispositivos y la memoria, liberada de su función, se afloja. ¿Para qué recordar dónde estuve si el teléfono lo sabe con fecha y coordenadas? El recuerdo se externalizó. Pero el recuerdo externalizado no es lo mismo: un dato no es una memoria. La memoria está hecha de olvido, deforma, elige, exagera, y en esa deformación construye el sentido. El archivo perfecto no construye nada. Solo conserva.
+
+Hay una fantasía detrás de toda esta acumulación, y es una fantasía sobre el tiempo. Guardamos como si fuéramos a tener, algún día, un futuro vacío y ocioso en el que por fin nos sentaríamos a revisar todo lo guardado. Ese futuro no existe. El yo del futuro estará tan ocupado y tan saturado como el yo del presente, y heredará no un tesoro sino una deuda, miles de archivos que tampoco va a mirar y que tampoco se va a animar a borrar. Le estamos dejando trabajo a alguien que también va a estar cansado.
+
+Lo que más me inquieta no es el exceso, sino lo que el exceso esconde. Entre esas catorce mil fotos hay, seguramente, diez que me importarían de verdad si pudiera encontrarlas. El problema no es que tenga poco; es que lo poco valioso está enterrado bajo lo mucho indiferente. La abundancia no nos enriqueció: nos hizo perder lo que sí valía en medio de lo que no. Es difícil ver una estrella en una ciudad iluminada. No porque la estrella se haya ido, sino porque hay demasiada luz inútil.
+
+Pienso en mi abuela, que tenía una sola caja de zapatos con cartas y fotos, y la conocía entera. Podía contar cada objeto, cada historia, porque eran pocos y por eso cada uno tenía lugar en ella. Su archivo era diminuto y su memoria era enorme. Quizás esa relación sea inversa: cuanto más afuera ponemos, menos adentro guardamos. Heredé su caja de zapatos. La miro entera cada tanto. Mis catorce mil fotos no las va a mirar nadie, empezando por mí.
+
+No voy a borrarlas, claro. Esa es la otra cara de la trampa: el exceso pesa, pero borrar duele, porque cada archivo es una posibilidad y renunciar a una posibilidad se siente como una pequeña muerte. Así que las dejo. Crecen. El año que viene serán dieciséis mil.
+
+A veces abro la galería al azar y aparece una foto que no recordaba haber sacado. Por un segundo, antes de seguir deslizando, me detengo. Ahí está, intacto, un instante que mi memoria había soltado y que la máquina retuvo sin entender. ¿Quién recuerda, entonces? ¿Ella, que guarda sin saber, o yo, que sé sin guardar?

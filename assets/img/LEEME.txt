@@ -1,0 +1,15 @@
+Carpeta para las imágenes de la revista.
+
+Poné acá las fotos de portada y de cada nota, por ejemplo:
+  - destacada.jpg
+  - nota-01.jpg
+  - nota-02.jpg
+  - nota-03.jpg
+
+Después, en el HTML correspondiente, reemplazá el bloque gris con textura
+(el div con clase "...__figura-ph" o "destacada__media") por una etiqueta:
+
+  <img src="assets/img/destacada.jpg" alt="Descripción de la imagen">
+
+Ojo con la ruta: desde la portada (index.html) es  assets/img/...
+y desde una nota (carpeta notas/) es  ../assets/img/...

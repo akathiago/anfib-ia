@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- TÍTULO DE LA PESTAÑA: reemplazable -->
+  <title>ANFIB.IA — Revista digital</title>
+
+  <!-- DESCRIPCIÓN para buscadores/redes: reemplazable -->
+  <meta name="description" content="Anfib.IA — revista digital sobre inteligencia artificial, tecnología y cultura.">
+
+  <!-- CSS: el orden importa. tokens → base → portada → efectos -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/portada.css">
+  <link rel="stylesheet" href="css/efectos.css">
+</head>
+<body>
+
+  <!-- ======================= CABECERA ======================= -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__barra">
+      <a class="cabecera__logo" href="index.html">ANFIB<span class="cabecera__punto">.</span>IA</a>
+      <nav class="cabecera__nav" aria-label="Secciones">
+        <!-- NAV: estas etiquetas son decorativas/editables -->
+        <a href="#destacada">Destacada</a>
+        <a href="#cortas">Notas</a>
+        <a href="#pie">Staff</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================= MÁSTIL / TÍTULO GRANDE ======================= -->
+    <section class="mastil" aria-label="Cabecera de la revista">
+      <div class="contenedor">
+        <p class="mastil__edicion is-placeholder">
+          <!-- EDICIÓN / FECHA: reemplazable -->
+          Edición 00 — El pantano digital · <span data-fecha>2026</span>
+        </p>
+
+        <!-- TÍTULO GRANDE de la revista -->
+        <h1 class="mastil__titulo">ANFIB<span class="cabecera__punto">.</span>IA</h1>
+
+        <p class="mastil__lema is-placeholder">
+          <!-- LEMA / BAJADA DE MARCA: reemplazable -->
+          Una revista anfibia: entre la máquina y el barro. Inteligencia
+          artificial, tecnología y cultura desde la orilla.
+        </p>
+      </div>
+    </section>
+
+    <hr class="regla">
+
+    <!-- ======================= NOTA DESTACADA ======================= -->
+    <section class="destacada" id="destacada" aria-labelledby="destacada-titulo">
+      <a class="destacada__link" href="notas/nota-destacada.html">
+        <div class="contenedor destacada__grid">
+
+          <div class="destacada__media">
+            <!-- IMAGEN DESTACADA -->
+            <img class="destacada__img" src="assets/portadaelcansanciodemirar.png"
+                 alt="El cansancio de mirar">
+          </div>
+
+          <div class="destacada__texto">
+            <span class="kicker">Nota destacada</span>
+
+            <h2 class="destacada__titulo" id="destacada-titulo">
+              El cansancio de mirar
+            </h2>
+
+            <p class="destacada__bajada">
+              Una atención que se entrenó para no quedarse, y el aburrimiento
+              —ese estado que pasamos décadas erradicando— como el suelo donde
+              crecía casi todo lo que importa.
+            </p>
+
+            <p class="destacada__firma">
+              Por Thiago Donato · 5 min de lectura
+            </p>
+
+            <span class="destacada__cta">Leer la nota →</span>
+          </div>
+
+        </div>
+      </a>
+    </section>
+
+    <hr class="regla">
+
+    <!-- ======================= 3 NOTAS CORTAS ======================= -->
+    <section class="cortas" id="cortas" aria-label="Notas cortas">
+      <div class="contenedor">
+        <h2 class="cortas__encabezado">
+          <span class="kicker">En esta edición</span>
+        </h2>
+
+        <ul class="cortas__grid">
+
+          <!-- ---------- NOTA CORTA 01 ---------- -->
+          <li class="corta">
+            <a class="corta__link" href="notas/nota-01.html">
+              <span class="corta__numero">01</span>
+              <span class="corta__categoria">Escritura</span>
+              <h3 class="corta__titulo">La voz prestada</h3>
+              <p class="corta__bajada">
+                Escribir a cuatro manos con algo que no tiene manos.
+              </p>
+              <span class="corta__cta">Leer →</span>
+            </a>
+          </li>
+
+          <!-- ---------- NOTA CORTA 02 ---------- -->
+          <li class="corta">
+            <a class="corta__link" href="notas/nota-02.html">
+              <span class="corta__numero">02</span>
+              <span class="corta__categoria">Educación</span>
+              <h3 class="corta__titulo">Enseñar lo que no entiendo</h3>
+              <p class="corta__bajada">
+                Dar clase parado al lado de una opacidad.
+              </p>
+              <span class="corta__cta">Leer →</span>
+            </a>
+          </li>
+
+          <!-- ---------- NOTA CORTA 03 ---------- -->
+          <li class="corta">
+            <a class="corta__link" href="notas/nota-03.html">
+              <span class="corta__numero">03</span>
+              <span class="corta__categoria">Memoria</span>
+              <h3 class="corta__titulo">Archivos que nunca voy a leer</h3>
+              <p class="corta__bajada">
+                Catorce mil fotos que nunca voy a mirar.
+              </p>
+              <span class="corta__cta">Leer →</span>
+            </a>
+          </li>
+
+          <!-- ---------- NOTA CORTA 04 ---------- -->
+          <li class="corta">
+            <a class="corta__link" href="notas/nota-04.html">
+              <span class="corta__numero">04</span>
+              <span class="corta__categoria">Lenguaje</span>
+              <h3 class="corta__titulo">Las palabras que ya no pesan</h3>
+              <p class="corta__bajada">
+                Le pedí a una máquina una carta de condolencias.
+              </p>
+              <span class="corta__cta">Leer →</span>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================= PIE / STAFF ======================= -->
+  <footer class="pie" id="pie">
+    <div class="contenedor pie__grid">
+      <div class="pie__marca">ANFIB<span class="cabecera__punto">.</span>IA</div>
+      <div class="pie__meta is-placeholder">
+        <!-- STAFF / CRÉDITOS: reemplazable -->
+        Revista digital · Edición 00<br>
+        Hecha en el barro · <span data-fecha>2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS: mejora progresiva. Si no carga, la revista igual se ve y se lee. -->
+  <script src="js/main.js" defer></script>
+  <script src="js/efectos.js" defer></script>
+</body>
+</html>

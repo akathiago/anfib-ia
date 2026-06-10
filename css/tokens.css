@@ -1,0 +1,76 @@
+/* ==========================================================================
+   ANFIB.IA — tokens.css
+   El "ADN" visual. TODO cuelga de estas variables.
+   Estética: magazine moderno con color. Anfibio = entre el agua y la tierra,
+   traducido a una paleta eléctrica sobre papel hueso, con tipografía de
+   carácter. Para cambiar el look, empezá tocando acá.
+   ========================================================================== */
+
+/* Tipografía con personalidad (Google Fonts):
+   - Bricolage Grotesque → titulares, editorial y con carácter.
+   - Hanken Grotesk      → cuerpo, limpio y muy legible.
+   Si estás sin internet, caen a un stack del sistema decente. */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  /* --- PALETA --------------------------------------------------------------
+     Tinta casi negra, papel hueso cálido, y TRES acentos eléctricos.
+     Cambiá un acento y se reviste media revista. */
+  --tinta:    #16140f;   /* texto y fondos oscuros, negro cálido */
+  --tinta-70: #4a4640;   /* texto secundario */
+  --papel:    #f2ead9;   /* fondo principal, hueso cálido */
+  --papel-2:  #e8dec8;   /* papel un punto más tostado */
+  --linea:    #d8cdb4;   /* divisores sobre papel */
+
+  --lima:   #c4f441;   /* verde ácido — el guiño anfibio, eléctrico */
+  --cobalto:#2b3ff0;   /* azul cobalto vibrante */
+  --coral:  #ff5630;   /* coral/naranja de impacto */
+
+  /* Texto recomendado sobre cada bloque de color (contraste cuidado). */
+  --sobre-lima:    var(--tinta);
+  --sobre-cobalto: var(--papel);
+  --sobre-coral:   var(--tinta);
+
+  /* --- TIPOGRAFÍA ---------------------------------------------------------- */
+  --fuente-display: "Bricolage Grotesque", "Arial Narrow", Helvetica, sans-serif;
+  --fuente-texto:   "Hanken Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* --- ESCALA (fluida) -----------------------------------------------------
+     Grande y con contraste fuerte entre display y cuerpo. */
+  --fs-display: clamp(3.5rem, 13vw, 12rem);   /* "ANFIB.IA" */
+  --fs-h1:      clamp(2.3rem, 6vw, 5rem);      /* titular destacado */
+  --fs-h2:      clamp(1.55rem, 3.2vw, 2.5rem); /* titulares de tarjetas */
+  --fs-lead:    clamp(1.15rem, 1.8vw, 1.55rem);/* bajadas */
+  --fs-body:    1.0625rem;                      /* cuerpo */
+  --fs-sm:      0.84rem;                         /* metadatos */
+  --fs-xs:      0.72rem;                         /* etiquetas */
+
+  --tracking-display: -0.03em;
+  --tracking-eyebrow:  0.18em;
+
+  /* --- ESPACIADO (8-based, con aire) -------------------------------------- */
+  --sp-1: 0.5rem;
+  --sp-2: 1rem;
+  --sp-3: 1.5rem;
+  --sp-4: 2.5rem;
+  --sp-5: 4rem;
+  --sp-6: 6rem;
+  --sp-7: 9rem;
+
+  /* --- BORDES / RADIOS ----------------------------------------------------- */
+  --borde:   1.5px solid var(--tinta);
+  --radio:   4px;          /* esquinas casi rectas: editorial, no "app" */
+  --ancho-max: 1320px;
+
+  /* --- SOMBRA (dura, tipo impresión desplazada) --------------------------- */
+  --sombra-dura: 8px 8px 0 var(--tinta);
+
+  /* --- MOTION -------------------------------------------------------------- */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-rapida: 160ms var(--ease);
+  --t-media:  320ms var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-rapida: 0ms; --t-media: 0ms; }
+}

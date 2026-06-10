@@ -1,0 +1,300 @@
+/* ==========================================================================
+   ANFIB.IA — portada.css
+   Magazine moderno con color: mástil asimétrico, nota destacada con bloque de
+   color y panel superpuesto, y tres notas cortas como bloques de color plenos.
+   Incluye una entrada animada y escalonada al cargar.
+   ========================================================================== */
+
+/* --- Entrada al cargar (staggered reveal) -------------------------------- */
+@keyframes subir {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: none; }
+}
+/* Los bloques del primer pantallazo entran escalonados al cargar. */
+.mastil__edicion { animation: subir 0.8s var(--ease) both; animation-delay: 0.05s; }
+.mastil__titulo  { animation: subir 0.9s var(--ease) both; animation-delay: 0.16s; }
+.mastil__lema    { animation: subir 0.9s var(--ease) both; animation-delay: 0.30s; }
+.destacada__media{ animation: subir 0.9s var(--ease) both; animation-delay: 0.42s; }
+.destacada__texto{ animation: subir 0.9s var(--ease) both; animation-delay: 0.54s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mastil__edicion, .mastil__titulo, .mastil__lema,
+  .destacada__media, .destacada__texto { animation: none; }
+}
+
+/* --- Mástil --------------------------------------------------------------- */
+.mastil {
+  padding-block: clamp(2.5rem, 6vw, 5rem) var(--sp-4);
+}
+
+.mastil__edicion {
+  font-family: var(--fuente-texto);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--tinta);
+  padding-bottom: var(--sp-3);
+  margin-bottom: var(--sp-3);
+  border-bottom: 1.5px solid var(--tinta);
+}
+
+.mastil__titulo {
+  font-size: var(--fs-display);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 0.84;
+  /* sangra apenas al borde para sensación de tamaño desbordante */
+  margin-left: -0.015em;
+}
+.mastil__titulo .cabecera__punto { padding-inline: 0.1em; }
+.mastil__titulo .cabecera__punto::after {
+  width: 0.16em; height: 0.16em;
+  left: 0.02em; bottom: 0.1em;
+}
+
+.mastil__lema {
+  font-family: var(--fuente-texto);
+  font-size: var(--fs-lead);
+  font-weight: 500;
+  color: var(--tinta-70);
+  max-width: 40ch;
+  margin-top: var(--sp-3);
+  margin-left: auto;        /* empuja el lema a la derecha: asimetría */
+  text-align: right;
+}
+
+/* --- Nota destacada ------------------------------------------------------- */
+.destacada { padding-block: var(--sp-2) var(--sp-4); }
+
+.destacada__link { display: block; }
+
+.destacada__grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: center;
+}
+
+/* Bloque de imagen: color pleno cobalto con un número gigante de fondo. */
+.destacada__media {
+  grid-column: 1 / 9;
+  grid-row: 1;
+  position: relative;
+  aspect-ratio: 16 / 11;
+  background: var(--cobalto);
+  border: 1.5px solid var(--tinta);
+  overflow: hidden;
+  display: grid;
+  place-items: end start;
+  padding: var(--sp-3);
+}
+/* número decorativo "00" enorme detrás */
+.destacada__media::before {
+  content: "00";
+  position: absolute;
+  right: -0.06em;
+  top: -0.28em;
+  font-family: var(--fuente-display);
+  font-weight: 800;
+  font-size: clamp(10rem, 30vw, 26rem);
+  line-height: 1;
+  color: var(--lima);
+  letter-spacing: -0.06em;
+  pointer-events: none;
+}
+/* foto real: cubre todo el bloque y tapa el "00" decorativo */
+.destacada__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+}
+.destacada__media-nota {
+  position: relative;
+  font-family: var(--fuente-texto);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--papel);
+  background: var(--tinta);
+  padding: 0.45em 0.8em;
+}
+
+/* Panel de texto: papel, superpuesto sobre el bloque de color. */
+.destacada__texto {
+  grid-column: 7 / 13;
+  grid-row: 1;
+  z-index: 3;
+  background: var(--papel);
+  border: 1.5px solid var(--tinta);
+  box-shadow: var(--sombra-dura);
+  padding: clamp(1.5rem, 3vw, 2.75rem);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.destacada .kicker {
+  align-self: flex-start;
+  background: var(--lima);
+  color: var(--sobre-lima);
+  padding: 0.4em 0.7em;
+}
+
+.destacada__titulo {
+  font-size: var(--fs-h1);
+  margin-top: var(--sp-1);
+}
+
+.destacada__bajada {
+  font-size: var(--fs-lead);
+  font-weight: 400;
+  color: var(--tinta-70);
+}
+
+.destacada__firma {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--tinta);
+}
+
+.destacada__cta {
+  align-self: flex-start;
+  margin-top: var(--sp-2);
+  font-family: var(--fuente-texto);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--papel);
+  background: var(--coral);
+  border: 1.5px solid var(--tinta);
+  padding: 0.7em 1.3em;
+  transition: transform var(--t-rapida), box-shadow var(--t-rapida);
+}
+.destacada__link:hover .destacada__cta,
+.destacada__link:focus-visible .destacada__cta {
+  transform: translate(-3px, -3px);
+  box-shadow: 5px 5px 0 var(--tinta);
+}
+
+/* --- Notas cortas (bloques de color) -------------------------------------- */
+.cortas { padding-block: var(--sp-2) var(--sp-4); }
+
+.cortas__encabezado {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-3);
+}
+.cortas__encabezado .kicker {
+  font-size: var(--fs-sm);
+  letter-spacing: 0.16em;
+}
+.cortas__encabezado::after {
+  content: "";
+  flex: 1;
+  height: 1.5px;
+  background: var(--tinta);
+}
+
+.cortas__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-3);
+}
+
+.corta {
+  border: 1.5px solid var(--tinta);
+  transition: transform var(--t-media), box-shadow var(--t-media);
+}
+/* cada tarjeta, un color (cuatro bloques en grilla 2×2) */
+.corta:nth-child(1) { background: var(--lima);    color: var(--sobre-lima); }
+.corta:nth-child(2) { background: var(--coral);   color: var(--sobre-coral); }
+.corta:nth-child(3) { background: var(--cobalto); color: var(--sobre-cobalto); }
+.corta:nth-child(4) { background: var(--tinta);   color: var(--papel); }
+
+/* asimetría: la columna derecha baja un escalón en pantallas anchas */
+@media (min-width: 901px) {
+  .corta:nth-child(even) { margin-top: var(--sp-5); }
+}
+
+.corta:hover,
+.corta:focus-within {
+  transform: translate(-5px, -5px);
+  box-shadow: var(--sombra-dura);
+}
+
+.corta__link {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  height: 100%;
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.corta__numero {
+  font-family: var(--fuente-display);
+  font-weight: 800;
+  font-size: clamp(3rem, 7vw, 5rem);
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+}
+.corta:nth-child(1) .corta__numero { color: var(--cobalto); }
+.corta:nth-child(2) .corta__numero { color: var(--papel); }
+.corta:nth-child(3) .corta__numero { color: var(--lima); }
+.corta:nth-child(4) .corta__numero { color: var(--coral); }
+
+.corta__categoria {
+  font-family: var(--fuente-texto);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  opacity: 0.85;
+}
+
+.corta__titulo { font-size: var(--fs-h2); }
+
+.corta__bajada {
+  font-size: var(--fs-body);
+  margin-top: auto;
+  opacity: 0.9;
+}
+
+.corta__cta {
+  font-family: var(--fuente-texto);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  display: inline-flex;
+  gap: 0.4em;
+  transition: gap var(--t-rapida);
+}
+.corta:hover .corta__cta,
+.corta:focus-within .corta__cta { gap: 1em; }
+
+/* --- RESPONSIVE ----------------------------------------------------------- */
+@media (max-width: 900px) {
+  .destacada__media {
+    grid-column: 1 / 13;
+    aspect-ratio: 16 / 10;
+  }
+  .destacada__texto {
+    grid-column: 1 / 13;
+    margin-top: calc(var(--sp-4) * -1);
+    margin-inline: var(--sp-3) 0;
+    box-shadow: 6px 6px 0 var(--tinta);
+  }
+  .mastil__lema { text-align: left; margin-left: 0; }
+  .cortas__grid { grid-template-columns: 1fr; }
+  .corta:nth-child(even) { margin-top: 0; }
+}
+
+@media (max-width: 560px) {
+  .destacada__texto { margin-inline: 0; }
+}
